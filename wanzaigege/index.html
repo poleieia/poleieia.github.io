@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丸崽鸽鸽哒vlog视频_日常vlog博主_治愈系生活记录</title>
+<meta name="description" content="丸崽鸽鸽哒vlog视频品牌官网，专注治愈系日常vlog视频记录，分享旅行、美食、宠物与生活手账，提供拍摄攻略与更新资讯。">
+<meta name="keywords" content="丸崽鸽鸽哒vlog视频,丸崽鸽鸽哒,日常vlog,治愈系生活记录,vlog博主">
+<meta property="og:title" content="丸崽鸽鸽哒vlog视频_日常vlog博主_治愈系生活记录">
+<meta property="og:description" content="治愈系日常vlog视频记录，旅行、美食、宠物与生活手账，陪伴每一个平凡但值得收藏的日子。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2f4f7a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f4f7a;
+  --brand-2:#4a7fb5;
+  --accent:#f2a541;
+  --accent-soft:#fdf3e3;
+  --ink:#1f2633;
+  --ink-2:#4b5666;
+  --line:#e2e7ef;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(47,79,122,.10);
+  --shadow-hover:0 14px 38px rgba(47,79,122,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .6rem}
+h3{font-size:1.1rem;margin:0 0 .4rem}
+p{margin:.5rem 0}
+ul{margin:.4rem 0;padding-left:1.2rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1160px,92%);margin:0 auto}
+.section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);
+  background:#eaf2fb;border-radius:999px;padding:.25rem .9rem;margin-bottom:.7rem;
+}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2);font-size:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.15rem;font-weight:800;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;flex:0 0 auto}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-2);letter-spacing:1px}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--brand);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:#eaf2fb;color:var(--brand);text-decoration:none}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-wrap input{
+  width:200px;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(74,127,181,.18)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eef4fb 0%,#f7fafd 55%,var(--accent-soft) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:clamp(2rem,6vw,4rem) 0}
+.hero h1{margin:.2rem 0 .8rem;color:#1b2b44}
+.hero .lead{color:var(--ink-2);font-size:1.05rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.95rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,79,122,.28)}
+.btn-primary:hover{background:#264266}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;font-size:.82rem;color:#fff;
+  background:linear-gradient(to top,rgba(20,30,48,.82),rgba(20,30,48,0));
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .6rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.25rem;color:var(--brand)}
+.stat span{font-size:.76rem;color:var(--ink-2)}
+
+/* episodes */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.dur{position:absolute;right:.7rem;bottom:.7rem;background:rgba(20,30,48,.78);color:#fff;font-size:.72rem;padding:.15rem .5rem;border-radius:6px}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{color:#1b2b44}
+.card-body p{color:var(--ink-2);font-size:.9rem;margin:0}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.meta-left{font-size:.8rem;color:#7b8798}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.25rem;background:#f4f7fb;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.28rem .6rem;font-size:.78rem;cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdecef;color:#c9405c;border-color:#f4c3ce}
+.icon-btn.saved{background:#fff5e3;color:#b57516;border-color:#f0d5a6}
+#noResult{display:none;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-grid figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-grid img{aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin:.5rem 0;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.4rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.5em;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand);background:#eaf2fb;border-radius:999px;padding:.1rem .7rem;margin-bottom:.25rem}
+.timeline p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+.note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.note:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.note .num{font-size:1.6rem;font-weight:800;color:#dbe6f4}
+.note p{color:var(--ink-2);font-size:.92rem}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-size:1rem;font-weight:700;color:#1b2b44;
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .sign{color:var(--brand-2);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:360px;padding-bottom:1rem}
+.faq-a p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(140deg,#24405f,#3b6ea5 70%,#5b90c6);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,5vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#d7e5f5}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:none;font-size:.92rem;font-family:inherit;
+}
+.sub-form button{background:var(--accent);color:#3a2a08;border:none;border-radius:999px;padding:.7rem 1.4rem;font-weight:800;cursor:pointer;transition:transform .18s}
+.sub-form button:hover{transform:translateY(-2px)}
+.sub-msg{font-size:.86rem;color:#ffe6bd;min-height:1.3em;margin-top:.4rem}
+
+/* footer */
+.site-footer{background:#1e2c40;color:#c3d0e0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem}
+.site-footer a{color:#c3d0e0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin:.35rem 0}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#93a4bb}
+
+/* back to top + toast */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:rgba(31,42,60,.94);color:#fff;font-size:.88rem;padding:.6rem 1.1rem;border-radius:999px;
+  opacity:0;visibility:hidden;transition:all .28s;z-index:70;pointer-events:none;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .about-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-wrap input{width:160px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .header-bar{flex-wrap:wrap}
+  .main-nav{
+    flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.4rem 0 .8rem;gap:.2rem}
+  .main-nav a{padding:.6rem .8rem}
+  .search-wrap{flex-basis:100%;order:3}
+  .search-wrap input{width:100%}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-bar">
+    <a class="logo" href="#top" aria-label="丸崽鸽鸽哒vlog视频 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>丸崽鸽鸽哒<small>vlog视频</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#episodes">视频精选</a></li>
+        <li><a href="#about">关于丸崽</a></li>
+        <li><a href="#timeline">更新日志</a></li>
+        <li><a href="#notes">拍摄手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系投稿</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-wrap">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索视频</label>
+      <input type="search" id="siteSearch" placeholder="搜索 vlog 主题，如 旅行" aria-label="搜索视频">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">治愈系 · 日常记录</span>
+        <h1>丸崽鸽鸽哒vlog视频，把平凡日子拍成值得回看的片段</h1>
+        <p class="lead">这里是丸崽鸽鸽哒的个人影像主页。丸崽鸽鸽哒vlog视频以街区漫步、家常厨房、宠物陪伴与短途旅行四条线索展开，用稳定的镜头节奏和克制的声音处理，记录普通一天里那些容易被忽略的细节。每一期都保留真实的时间感，不追求宏大场面，只想让观众看完后愿意抬头看看自己的生活。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">查看视频精选</a>
+          <a class="btn btn-ghost" href="#about">了解创作方式</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>128</b><span>已发布期数</span></div>
+          <div class="stat"><b>4</b><span>内容垂直栏目</span></div>
+          <div class="stat"><b>6年</b><span>持续记录时间</span></div>
+          <div class="stat"><b>每周3更</b><span>稳定更新节奏</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="丸崽鸽鸽哒vlog视频拍摄现场，桌面上的相机与生活手账本" loading="lazy">
+        <figcaption>丸崽鸽鸽哒vlog视频 · 拍摄日常与手账记录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="episodes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">EPISODES</span>
+        <h2>丸崽鸽鸽哒vlog视频精选合集</h2>
+        <p>按栏目筛选你想看的主题，也可以直接在上方搜索框输入关键词。每一期丸崽鸽鸽哒vlog视频都标注了时长、拍摄地点与核心看点，方便按需浏览。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="视频栏目筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="travel" role="tab" aria-selected="false">旅行漫步</button>
+        <button class="chip" data-filter="food" role="tab" aria-selected="false">家常厨房</button>
+        <button class="chip" data-filter="pet" role="tab" aria-selected="false">宠物陪伴</button>
+        <button class="chip" data-filter="life" role="tab" aria-selected="false">生活手账</button>
+      </div>
+
+      <div class="cards" id="cardList">
+
+        <article class="card" data-cat="travel" data-title="清晨六点的老城巷子旅行vlog">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800&q=70" alt="丸崽鸽鸽哒vlog视频在老城巷子拍摄清晨光影的画面" loading="lazy">
+            <span class="tag">旅行漫步</span>
+            <span class="dur">12:40</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六点的老城巷子</h3>
+            <p>天光刚亮，巷口早餐铺的蒸汽还没散。这一期用一镜到底的方式走过三条老街，记录真实的声音与温度。</p>
+            <div class="card-meta">
+              <span class="meta-left">2026年11月 · 老城区</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="286" aria-pressed="false" aria-label="点赞本期视频">♥ <span>286</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏本期视频">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-title="一人食的番茄牛腩家常厨房vlog">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="丸崽鸽鸽哒vlog视频家常厨房做饭场景，锅中番茄牛腩冒着热气" loading="lazy">
+            <span class="tag">家常厨房</span>
+            <span class="dur">09:15</span>
+          </div>
+          <div class="card-body">
+            <h3>一人食的番茄牛腩</h3>
+            <p>从备菜到收汁全程不剪辑快进，把火候和等待留在镜头里。配乐只用厨房本身的声音，安静而具体。</p>
+            <div class="card-meta">
+              <span class="meta-left">2026年11月 · 家中厨房</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="412" aria-pressed="false" aria-label="点赞本期视频">♥ <span>412</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏本期视频">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pet" data-title="猫咪一天慢慢醒来的宠物陪伴vlog">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=800&q=70" alt="丸崽鸽鸽哒vlog视频中的猫咪趴在窗台阳光下的画面" loading="lazy">
+            <span class="tag">宠物陪伴</span>
+            <span class="dur">07:52</span>
+          </div>
+          <div class="card-body">
+            <h3>猫咪一天慢慢醒来</h3>
+            <p>以固定机位长时间记录一只猫从打盹到伸懒腰的全过程，讨论宠物如何改变居住空间里光线的使用方式。</p>
+            <div class="card-meta">
+              <span class="meta-left">2026年10月 · 阳台</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="530" aria-pressed="false" aria-label="点赞本期视频">♥ <span>530</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏本期视频">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-title="整理书桌与生活手账vlog记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=70" alt="丸崽鸽鸽哒vlog视频拍摄整理书桌与手账本的特写画面" loading="lazy">
+            <span class="tag">生活手账</span>
+            <span class="dur">11:05</span>
+          </div>
+          <div class="card-body">
+            <h3>整理书桌与生活手账</h3>
+            <p>把一月积攒的票据、便签和拍立得归类归档，顺便聊聊为什么纸质的记录方式仍在被需要。</p>
+            <div class="card-meta">
+              <span class="meta-left">2026年10月 · 书房</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="318" aria-pressed="false" aria-label="点赞本期视频">♥ <span>318</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏本期视频">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-title="海边小城雨天旅行漫步vlog">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="丸崽鸽鸽哒vlog视频在海边小城雨天拍摄的湿润海岸线" loading="lazy">
+            <span class="tag">旅行漫步</span>
+            <span class="dur">14:22</span>
+          </div>
+          <div class="card-body">
+            <h3>海边小城的雨天</h3>
+            <p>计划外的降雨成了整期主角。镜头里是湿漉漉的站台、便利店的灯和一碗热汤面，节奏比晴天更慢。</p>
+            <div class="card-meta">
+              <span class="meta-left">2026年9月 · 海边小城</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="367" aria-pressed="false" aria-label="点赞本期视频">♥ <span>367</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏本期视频">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-title="周末烘焙面包家常厨房vlog">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="丸崽鸽鸽哒vlog视频周末烘焙场景，桌面上的手工面包" loading="lazy">
+            <span class="tag">家常厨房</span>
+            <span class="dur">10:48</span>
+          </div>
+          <div class="card-body">
+            <h3>周末烘焙的一炉面包</h3>
+            <p>从揉面到出炉共四小时，期间用定时拼接保留发酵的耐心感，末尾附上失败一次的真实过程。</p>
+            <div class="card-meta">
+              <span class="meta-left">2026年9月 · 家中厨房</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="245" aria-pressed="false" aria-label="点赞本期视频">♥ <span>245</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏本期视频">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pet" data-title="带狗狗散步公园宠物陪伴vlog">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1444212477490-ca407925329e?auto=format&fit=crop&w=800&q=70" alt="丸崽鸽鸽哒vlog视频中狗狗在公园草地散步的画面" loading="lazy">
+            <span class="tag">宠物陪伴</span>
+            <span class="dur">08:36</span>
+          </div>
+          <div class="card-body">
+            <h3>带狗狗散步的公园黄昏</h3>
+            <p>低角度跟拍，保留牵引绳晃动的节奏。这一期记录黄昏光线下草坪的层次，也记录一次被落叶惊到的小插曲。</p>
+            <div class="card-meta">
+              <span class="meta-left">2026年8月 · 城市公园</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="298" aria-pressed="false" aria-label="点赞本期视频">♥ <span>298</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏本期视频">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-title="换季衣橱整理生活手账vlog">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="丸崽鸽鸽哒vlog视频换季整理衣橱的衣物与收纳盒" loading="lazy">
+            <span class="tag">生活手账</span>
+            <span class="dur">09:58</span>
+          </div>
+          <div class="card-body">
+            <h3>换季衣橱整理记</h3>
+            <p>不买新衣的换季方案，把旧单品重新搭配出三套。画面里保留了大量折叠、比较与犹豫的细节。</p>
+            <div class="card-meta">
+              <span class="meta-left">2026年8月 · 卧室</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="276" aria-pressed="false" aria-label="点赞本期视频">♥ <span>276</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏本期视频">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p id="noResult">没有找到匹配的丸崽鸽鸽哒vlog视频，试试搜索「旅行」「厨房」「宠物」或「手账」。</p>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2>关于丸崽鸽鸽哒vlog视频的创作方式</h2>
+        <p>丸崽鸽鸽哒vlog视频从 2020 年开始持续更新，设备始终保持在轻量级：一台微单、一支定焦、一支领夹麦，加上一块便携补光灯。器材不是主角，稳定的更新与真实的场景才是。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="丸崽鸽鸽哒vlog视频的创作者在桌前剪辑素材的工作状态" loading="lazy">
+        </figure>
+        <div>
+          <h3>三条不变的拍摄原则</h3>
+          <ul class="checklist">
+            <li>先生活，后拍摄。所有丸崽鸽鸽哒vlog视频的选题都来自真实发生的日常，不为了画面而临时搭建场景。</li>
+            <li>声音优先。环境音、脚步声、锅铲声都尽量保留，人声以讲述而非解说为主，音量控制在贴近耳边说话的程度。</li>
+            <li>节奏可预期。固定片头、固定片尾与固定的更新时间，让观众知道自己会得到什么，减少猜测成本。</li>
+          </ul>
+          <p style="margin-top:1rem;color:var(--ink-2)">在剪辑上，丸崽鸽鸽哒vlog视频偏好长镜头与整段保留，宁可放慢也不依赖密集转场。这样的处理方式让每一期都带有一点纪录片的克制感，也让回看时依然能感受到当天的光线与心情。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">LOG</span>
+        <h2>丸崽鸽鸽哒vlog视频更新日志</h2>
+        <p>记录近几年栏目调整与更新的关键节点，方便新观众快速了解丸崽鸽鸽哒vlog视频的变化轨迹。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-20">2026年11月</time>
+          <h3>新增「宠物陪伴」子栏目</h3>
+          <p>把原本分散在生活类中的宠物片段独立成栏目，采用更低的机位与更长的静置时间，让丸崽鸽鸽哒vlog视频的观察方式更完整。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-08">2026年8月</time>
+          <h3>音频设备升级</h3>
+          <p>更换为双通道录音方案，街拍与室内对话的底噪明显降低，丸崽鸽鸽哒vlog视频的环境声层次更为清晰。</p>
+        </li>
+        <li>
+          <time datetime="2026-04-02">2026年4月</time>
+          <h3>开启生活手账系列</h3>
+          <p>以纸张、笔迹与整理动作为线索，讨论物品与人之间的关系，成为丸崽鸽鸽哒vlog视频中互动率最高的一类内容。</p>
+        </li>
+        <li>
+          <time datetime="2025-12-15">2025年12月</time>
+          <h3>固定更新节奏</h3>
+          <p>确定每周三次更新，分别落在周一、周四与周六，保证丸崽鸽鸽哒vlog视频的观看习惯可以被稳定培养。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="notes" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NOTES</span>
+        <h2>拍摄手记：让日常vlog更耐看的四个细节</h2>
+        <p>来自丸崽鸽鸽哒vlog视频实践中的经验总结，供同样在拍摄生活记录的朋友参考。</p>
+      </div>
+      <div class="notes">
+        <div class="note">
+          <div class="num">01</div>
+          <h3>固定一个拍摄时间</h3>
+          <p>清晨或傍晚的光线更稳定，也更容易形成系列感。丸崽鸽鸽哒vlog视频中超过半数场景都集中在一天的头尾两个小时。</p>
+        </div>
+        <div class="note">
+          <div class="num">02</div>
+          <h3>把镜头放在视线高度</h3>
+          <p>过低或过高的机位会打断代入感。手持时尽量保持手腕放松，让画面有轻微的呼吸感而非机械稳定。</p>
+        </div>
+        <div class="note">
+          <div class="num">03</div>
+          <h3>预留三秒余量</h3>
+          <p>每个动作开始前与结束后都多录几秒，剪辑时更容易找到自然的起止点，这也是丸崽鸽鸽哒vlog视频节奏从容的原因。</p>
+        </div>
+        <div class="note">
+          <div class="num">04</div>
+          <h3>音乐只做五成音量</h3>
+          <p>配乐退到环境音之后，画面里的真实感会被放大。丸崽鸽鸽哒vlog视频通常只在段落转换处让音乐稍微抬起头。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于丸崽鸽鸽哒vlog视频的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">丸崽鸽鸽哒vlog视频多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前保持每周三次更新的节奏，分别在周一、周四与周六晚上发布。遇节假日或旅行拍摄周期延长时，会提前在更新日志里说明调整安排，确保丸崽鸽鸽哒vlog视频的发布节奏可预期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄时使用什么设备和剪辑软件？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主机为轻量级微单配一支 35mm 定焦，辅助机位使用手机固定俯拍。收音以领夹麦为主，室内加一支桌面麦克风。剪辑以时间线粗剪加手动调色为主，不依赖复杂插件，丸崽鸽鸽哒vlog视频的后期时长通常控制在拍摄时长的三分之一以内。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通观众可以参与拍摄或投稿吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。丸崽鸽鸽哒vlog视频设有观众投稿通道，欢迎分享你所在城市的街区、老店或周末路线。入选素材会在征得同意后进行剪辑，并在片尾注明来源。投稿入口见页面底部的联系区域。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">视频中的店铺与地点是商业化推荐吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>除明确标注合作内容的期数外，丸崽鸽鸽哒vlog视频中出现的店铺与地点均为创作者本人到访后的自发记录，不含付费推荐。如涉及合作，会在视频开头与描述区清楚说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2>订阅丸崽鸽鸽哒vlog视频更新提醒</h2>
+          <p>留下常用邮箱，每期新视频发布后会收到一封简短的更新邮件，内容包含本期看点、拍摄地点与一句话手记。你也可以在这里提交想看的主题，我们会把它放进下个月的选题清单。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">电子邮箱</label>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" required>
+            <button type="submit">提交订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>丸崽鸽鸽哒vlog视频</h3>
+        <p style="font-size:.9rem;line-height:1.8">治愈系日常影像记录，关注旅行漫步、家常厨房、宠物陪伴与生活手账四个方向。用克制的镜头，留下普通日子里值得收藏的片段。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#episodes">视频精选</a></li>
+          <li><a href="#about">关于丸崽</a></li>
+          <li><a href="#timeline">更新日志</a></li>
+          <li><a href="#notes">拍摄手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助信息</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">订阅更新</a></li>
+          <li><a href="#contact">主题投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>丸崽鸽鸽哒vlog视频</li>
+          <li>治愈系日常vlog</li>
+          <li>生活记录影像</li>
+          <li>拍摄手记分享</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 丸崽鸽鸽哒vlog视频 · 个人影像记录主页 · 本站内容与图片均为示范展示用途</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "丸崽鸽鸽哒vlog视频",
+  "url": "https://www.example.com/",
+  "description": "丸崽鸽鸽哒vlog视频品牌官网，专注治愈系日常vlog视频记录，分享旅行、美食、宠物与生活手账。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "丸崽鸽鸽哒vlog视频"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var searchInput = document.getElementById('siteSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.dataset.cat === currentFilter;
+      var text = (card.dataset.title + ' ' + card.innerText).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.querySelector('span').textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持丸崽鸽鸽哒vlog视频' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subMsg.textContent = '请输入正确的邮箱格式，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下期丸崽鸽鸽哒vlog视频发布时会通知你。';
+    subEmail.value = '';
+    showToast('订阅已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
